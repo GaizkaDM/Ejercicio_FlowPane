@@ -1,0 +1,10 @@
+.Fpanel {
+    -fx-border-color: blue;
+    -fx-padding: 10;
+    -fx-border-style: solid inside;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+    -fx-border-insets: 0;
+}
+
+
